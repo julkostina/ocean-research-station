@@ -8,7 +8,7 @@
 
 body {
   font-family: "Arial", sans-serif;
-  background-color: #e8f2f9; /* Темно-синій — колір глибокого океану */
+  background-color: #e8f2f9;
   color: #273034;
   margin: 0;
   display: flex;
@@ -16,15 +16,19 @@ body {
   gap: 32px;
 }
 
-/* ================================
-   2. HEADER
-================================ */
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
 
-.discovered, .header, .discovered-container{
+.discovered,
+.header,
+.discovered-container {
   display: flex;
   flex-direction: column;
 }
-
 
 .header {
   background: linear-gradient(#006094, #67bafd);
@@ -33,55 +37,77 @@ body {
   flex-direction: column;
   justify-content: center;
   align-content: center;
-  color: #EBF3FF;
+  color: #ebf3ff;
 }
 
-/* ================================
-   3. СЕКЦІЯ "DISCOVERED SPECIES"
-================================ */
-.discovered{
-    padding: 64px 32px;
-    gap:48px;
+.discovered {
+  padding: 64px 32px;
+  gap: 48px;
 }
-.discovered-container{
-    gap:24px;
+.discovered-container {
+  gap: 24px;
 }
 
-.cards-container{
-    display: grid;
-    /* grid: repeat(3, 1fr); */
-    grid-template-columns: repeat(3,1fr);
-
-}
-/* ================================
-   4. КАРТКА ТВАРИНИ
-================================ */
-.header div, .discovered-container, .discovered-button,.description-text{
-    margin: 0 auto;
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
 }
 
-.header h1{
-    font-size: 60px;
-    font-weight: 800;
-    letter-spacing: -3px;
+.header div,
+.discovered-container,
+.discovered-button,
+.description-text,
+.species-card {
+  margin: 0 auto;
+}
+.description-text {
+  max-width: fit-content;
 }
 
-.description-text{
-     font-size: 20px;
+.footer {
+  display: flex;
+  justify-content: space-between;
+  background-color: #dfeaf1;
+  color: #005482;
+  padding: 64px 48px;
+}
+.footer-list {
+  display: flex;
+  gap: 24px;
+}
+
+.header h1 {
+  font-size: 60px;
+  font-weight: 800;
+  letter-spacing: -3px;
+}
+
+.description-text {
+  font-size: 20px;
+  font-weight: 500;
+}
+.discovered-title {
+  color: #005482;
+  font-size: 36px;
+  letter-spacing: -0, 9px;
+}
+.discovered-button {
+  color: #005560;
+  background-color: #96e6f6;
+  border-radius: 45px;
+  border: none;
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: 700;
+  max-width: fit-content;
+}
+.species-card h3 {
+  text-align: center;
+}
+.footer a {
+  color: #005482;
+}
+.footer-list a{
+    font-size: 14px;
     font-weight: 500;
-}
-.discovered-title{
-    color: #005482;
-    font-size: 36px;
-    letter-spacing: -0,9px;
-}
-.discovered-button{
-    color: #005560;
-    background-color: #96E6F6;
-    border-radius: 45px;
-    border:none;
-    padding: 10px 24px;
-    font-size:16px;
-    font-weight: 700;
-    max-width: fit-content;
 }
