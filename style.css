@@ -31,13 +31,14 @@ a {
 }
 
 .header {
-  background: linear-gradient(#006094, #67bafd);
-  height: 300px;
+  background: url("./images/waves.png"), linear-gradient(#006094, #67bafd),url("./images/SVG\ \(1\).png");
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-content: center;
   color: #ebf3ff;
+  background-repeat: no-repeat;
+  background-position: center, center, -5px;
 }
 
 .discovered {
@@ -107,7 +108,9 @@ a {
 .footer a {
   color: #005482;
 }
-.footer-list a{
-    font-size: 14px;
-    font-weight: 500;
+.footer-list a {
+  font-size: 14px;
+  font-weight: 500;
 }
+
+/* Css ефекти */
