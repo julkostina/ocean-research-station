@@ -31,14 +31,16 @@ a {
 }
 
 .header {
-  background: url("./images/waves.png"), linear-gradient(#006094, #67bafd),url("./images/SVG\ \(1\).png");
+  height: 300px;
+  background: url("./images/waves.png"), url("./images/SVG\ \(1\).png"), linear-gradient(#006094, #67bafd);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-content: center;
   color: #ebf3ff;
   background-repeat: no-repeat;
-  background-position: center, center, -5px;
+  background-position: center center, bottom center, center;
+  background-size: 100% 100%, 100% 64px, cover;
 }
 
 .discovered {
@@ -52,6 +54,7 @@ a {
 .cards-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  gap:32px;
 }
 
 .header div,
@@ -101,6 +104,20 @@ a {
   font-size: 16px;
   font-weight: 700;
   max-width: fit-content;
+}
+.species-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  gap: 16px;
+  padding: 24px 24px 28px;
+  background-color: #ffffff;
+  border-radius: 32px;
+}
+.species-card:hover{
+  cursor:pointer;
 }
 .species-card h3 {
   text-align: center;
