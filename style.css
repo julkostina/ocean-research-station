@@ -25,19 +25,33 @@ a {
 
 .discovered,
 .header,
-.discovered-container {
+.discovered-container, .description-container {
   display: flex;
   flex-direction: column;
 }
-
+.description-container-top{
+  display: flex;
+  justify-content: space-between;
+}
 .header {
-  background: linear-gradient(#006094, #67bafd);
   height: 300px;
+  background:
+    url("./images/waves.png"), url("./images/SVG\ \(1\).png"),
+    linear-gradient(#006094, #67bafd);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-content: center;
   color: #ebf3ff;
+  background-repeat: no-repeat;
+  background-position:
+    center center,
+    bottom center,
+    center;
+  background-size:
+    100% 100%,
+    100% 64px,
+    cover;
 }
 
 .discovered {
@@ -47,21 +61,57 @@ a {
 .discovered-container {
   gap: 24px;
 }
-
+.container-top-temp{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #96E6F6;
+  color: #005560;
+  font-weight: 700;
+  padding: 6px 16px;
+  border-radius: 45px;
+  font-size: 14px;
+}
+.container-top-temp p {
+  margin: 0;
+}
+.container-top-temp img {
+  width: 14px;
+  height: 14px;
+}
 .cards-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
 }
-
+.description-image img{
+  border-radius: 32px;
+}
 .header div,
 .discovered-container,
 .discovered-button,
 .description-text,
-.species-card {
+.species-card, .depths-title, .depth-tabs {
   margin: 0 auto;
 }
 .description-text {
   max-width: fit-content;
+}
+.depths{
+  display: flex;
+  flex-direction: column;
+  padding: 64px 32px;
+  gap:32px
+}
+
+.depth-tabs{
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #DFEAF1;
+  gap:7.23px;
+  padding: 8px 106px;
+  border-radius: 45px;
+  justify-content: center;
 }
 
 .footer {
@@ -86,10 +136,13 @@ a {
   font-size: 20px;
   font-weight: 500;
 }
-.discovered-title {
+.discovered-title, .depths-title {
   color: #005482;
   font-size: 36px;
-  letter-spacing: -0, 9px;
+  letter-spacing: -0.9px;
+}
+.description-container-description{
+  color: #545D62;
 }
 .discovered-button {
   color: #005560;
@@ -101,13 +154,112 @@ a {
   font-weight: 700;
   max-width: fit-content;
 }
+.depths-button{
+  padding: 10px 24px;
+  border-radius: 40px;
+  border: none;
+  color: #545D62;
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.depths-button:hover {
+  color: #006094;
+}
+.active-button{
+  background-color: #FFFFFF;
+  color: #006094;
+  font-weight: 700;
+}
+.container-top-depth {
+  color: #7c98a8;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.species-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  gap: 16px;
+  padding: 24px 24px 28px;
+  background-color: #ffffff;
+  border-radius: 32px;
+}
+.species-card:hover {
+  cursor: pointer;
+}
 .species-card h3 {
   text-align: center;
 }
 .footer a {
   color: #005482;
 }
-.footer-list a{
-    font-size: 14px;
-    font-weight: 500;
+.footer-list a {
+  font-size: 14px;
+  font-weight: 500;
 }
+
+.depths-tab-container .active-tab {
+  display: flex;
+}
+.depths-description {
+  display: none;
+  border-radius: 45px;
+  padding: 48px;
+  gap:32px;
+  justify-content: space-between;
+  transition: background-color 0.3s;
+}
+
+/* Поверхня — світла тема (за замовчуванням) */
+.depths-description.zone-surface {
+  background: linear-gradient( rgb(103 186 253 / 0.2), rgb(239 248 254 / 1));
+}
+
+/* Сутінкова зона — трохи приглушеніша світла тема */
+.depths-description.zone-twilight {
+  background: linear-gradient( rgb(103 130 148 / 0.2), rgb(223 234 241 / 1));
+}
+
+/* Безодня — темна тема */
+.depths-description.zone-abyss {
+  background: #0b3550;
+  color: #ffffff;
+}
+.depths-description.zone-abyss .description-container-title {
+  color: #ffffff;
+}
+.depths-description.zone-abyss .description-container-description {
+  color: #9fb8c4;
+}
+.depths-description.zone-abyss .container-top-temp {
+  background-color: #cfe3ea;
+  color: #0b3550;
+}
+.depths-description.zone-abyss .container-top-depth {
+  color: #7fb8d8;
+}
+
+/* Маріанська западина — майже чорна тема */
+.depths-description.zone-mariana {
+  background: #05080c;
+  color: #ffffff;
+}
+.depths-description.zone-mariana .description-container-title {
+  color: #ffffff;
+}
+.depths-description.zone-mariana .description-container-description {
+  color: #8a9aa1;
+}
+.depths-description.zone-mariana .container-top-temp {
+  background-color: #1b2b33;
+  color: #ffffff;
+}
+.depths-description.zone-mariana .container-top-depth {
+  color: #5c6f78;
+}
+
