@@ -22,3 +22,23 @@ cards.forEach(function(card) {
         console.log('Відкрито тварин: ' + score);
     };
 });
+
+// Перемикання табів "Глибини океану"
+let depthButtons = document.querySelectorAll('.depths-button');
+let depthPanels = document.querySelectorAll('.depths-description');
+
+depthButtons.forEach(function(button, index) {
+    button.onclick = function() {
+        // Знімаємо активний стан з усіх кнопок і панелей
+        depthButtons.forEach(function(btn) {
+            btn.classList.remove('active-button');
+        });
+        depthPanels.forEach(function(panel) {
+            panel.classList.remove('active-tab');
+        });
+
+        // Активуємо кнопку та панель, що відповідають одна одній за індексом
+        button.classList.add('active-button');
+        depthPanels[index].classList.add('active-tab');
+    };
+});

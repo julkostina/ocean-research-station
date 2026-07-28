@@ -62,12 +62,22 @@ a {
   gap: 24px;
 }
 .container-top-temp{
+  display: flex;
+  align-items: center;
+  gap: 6px;
   background-color: #96E6F6;
   color: #005560;
   font-weight: 700;
   padding: 6px 16px;
   border-radius: 45px;
   font-size: 14px;
+}
+.container-top-temp p {
+  margin: 0;
+}
+.container-top-temp img {
+  width: 14px;
+  height: 14px;
 }
 .cards-container {
   display: grid;
@@ -148,13 +158,25 @@ a {
   padding: 10px 24px;
   border-radius: 40px;
   border: none;
-    color: #545D62;
-    background-color: transparent;
+  color: #545D62;
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.depths-button:hover {
+  color: #006094;
 }
 .active-button{
   background-color: #FFFFFF;
   color: #006094;
   font-weight: 700;
+}
+.container-top-depth {
+  color: #7c98a8;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 .species-card {
   display: flex;
@@ -188,7 +210,56 @@ a {
   display: none;
   border-radius: 45px;
   padding: 48px;
-  background: linear-gradient( rgb(103 186 253 / 0.2), rgb(239 248 254 / 1));
   gap:32px;
+  justify-content: space-between;
+  transition: background-color 0.3s;
+}
+
+/* Поверхня — світла тема (за замовчуванням) */
+.depths-description.zone-surface {
+  background: linear-gradient( rgb(103 186 253 / 0.2), rgb(239 248 254 / 1));
+}
+
+/* Сутінкова зона — трохи приглушеніша світла тема */
+.depths-description.zone-twilight {
+  background: linear-gradient( rgb(103 130 148 / 0.2), rgb(223 234 241 / 1));
+}
+
+/* Безодня — темна тема */
+.depths-description.zone-abyss {
+  background: #0b3550;
+  color: #ffffff;
+}
+.depths-description.zone-abyss .description-container-title {
+  color: #ffffff;
+}
+.depths-description.zone-abyss .description-container-description {
+  color: #9fb8c4;
+}
+.depths-description.zone-abyss .container-top-temp {
+  background-color: #cfe3ea;
+  color: #0b3550;
+}
+.depths-description.zone-abyss .container-top-depth {
+  color: #7fb8d8;
+}
+
+/* Маріанська западина — майже чорна тема */
+.depths-description.zone-mariana {
+  background: #05080c;
+  color: #ffffff;
+}
+.depths-description.zone-mariana .description-container-title {
+  color: #ffffff;
+}
+.depths-description.zone-mariana .description-container-description {
+  color: #8a9aa1;
+}
+.depths-description.zone-mariana .container-top-temp {
+  background-color: #1b2b33;
+  color: #ffffff;
+}
+.depths-description.zone-mariana .container-top-depth {
+  color: #5c6f78;
 }
 

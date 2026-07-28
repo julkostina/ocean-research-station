@@ -7,7 +7,7 @@
     <!-- Підключення нормалізації (розглянемо нижче) -->
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css "
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
     />
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -73,10 +73,13 @@
           <button class="depths-button">Mariana Trench (-2000m)</button>
         </div>
         <article class="depths-tab-container">
-          <div class="depths-description active-tab">
+          <div class="depths-description zone-surface active-tab">
             <div class="description-container">
               <div class="description-container-top">
-                <div class="container-top-temp"><p>Temp: 24°C</p></div>
+                <div class="container-top-temp">
+                  <img src="./images/Container.png" alt="" />
+                  <p>Temp: 24°C</p>
+                </div>
                 <span class="container-top-depth">0m</span>
               </div>
               <h2 class="description-container-title">The Sunlit Surface</h2>
@@ -90,55 +93,61 @@
               <img src="./images/sunlit-ocean.png" alt="The Sunlit Surface" />
             </div>
           </div>
-          <div class="depths-description">
+          <div class="depths-description zone-twilight">
             <div class="description-container">
               <div class="description-container-top">
-                <div class="container-top-temp"><p>Temp: 24°C</p></div>
-                <span class="container-top-depth">0m</span>
+                <div class="container-top-temp">
+                  <img src="./images/Container.png" alt="" />
+                  <p>Temp: 8°C</p>
+                </div>
+                <span class="container-top-depth">-500m</span>
               </div>
-              <h2 class="description-container-title">The Sunlit Surface</h2>
+              <h2 class="description-container-title">The Twilight Zone</h2>
               <p class="description-container-description">
-                The epipelagic zone receives ample sunlight, fueling
-                photosynthesis and supporting the majority of ocean life,
-                including playful dolphins and coastal crabs.
+                Sunlight rapidly fades in the mesopelagic zone.
+                Bioluminescence begins to appear as glowing jellyfish and
+                squid navigate the dim, cool waters.
               </p>
             </div>
             <div class="description-image">
-              <img src="./images/sunlit-ocean.png" alt="The Sunlit Surface" />
+              <img
+                src="./images/ocean-twilight-zone.png"
+                alt="The Twilight Zone"
+              />
             </div>
           </div>
-          <div class="depths-description">
+          <div class="depths-description zone-abyss">
             <div class="description-container">
               <div class="description-container-top">
-                <div class="container-top-temp"><p>Temp: 24°C</p></div>
-                <span class="container-top-depth">0m</span>
+                <div class="container-top-temp"><p>❄️ Temp: 2°C</p></div>
+                <span class="container-top-depth">-1000m</span>
               </div>
-              <h2 class="description-container-title">The Sunlit Surface</h2>
+              <h2 class="description-container-title">The Abyss</h2>
               <p class="description-container-description">
-                The epipelagic zone receives ample sunlight, fueling
-                photosynthesis and supporting the majority of ocean life,
-                including playful dolphins and coastal crabs.
+                Complete darkness and immense pressure characterize the
+                bathypelagic zone. Strange creatures like the Anglerfish use
+                bioluminescent lures to survive.
               </p>
             </div>
             <div class="description-image">
-              <img src="./images/sunlit-ocean.png" alt="The Sunlit Surface" />
+              <img src="./images/deep-ocean.png" alt="The Abyss" />
             </div>
           </div>
-          <div class="depths-description">
+          <div class="depths-description zone-mariana">
             <div class="description-container">
               <div class="description-container-top">
-                <div class="container-top-temp"><p>Temp: 24°C</p></div>
-                <span class="container-top-depth">0m</span>
+                <div class="container-top-temp"><p>❄️ Temp: 1°C</p></div>
+                <span class="container-top-depth">-2000m+</span>
               </div>
-              <h2 class="description-container-title">The Sunlit Surface</h2>
+              <h2 class="description-container-title">The Mariana Trench</h2>
               <p class="description-container-description">
-                The epipelagic zone receives ample sunlight, fueling
-                photosynthesis and supporting the majority of ocean life,
-                including playful dolphins and coastal crabs.
+                The hadalpelagic zone, the deepest trenches on Earth. Pitch
+                black and near-freezing, home to highly specialized life
+                forms like pale snailfish.
               </p>
             </div>
             <div class="description-image">
-              <img src="./images/sunlit-ocean.png" alt="The Sunlit Surface" />
+              <img src="./images/Mariana-trench.png" alt="The Mariana Trench" />
             </div>
           </div>
         </article>
